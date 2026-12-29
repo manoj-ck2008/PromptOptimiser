@@ -1,0 +1,8 @@
+__pycache__/
+.private/
+runs/
+staging/
+*.sqlite*
+*.db*
+*.egg-info/
+.venv/

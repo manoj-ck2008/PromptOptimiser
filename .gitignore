@@ -1,0 +1,56 @@
+# Strict privacy isolation: NEVER track personal chat datasets, private review DBs, or raw historical archives.
+Private-corpus.zip
+prompt_optimiser_dataset_gem1.zip
+prompt-sample-arc7.zip
+agent7_prompt_optimizer_dataset.zip
+Agent-starter.zip
+Agent-prompts.md
+Prompt-optimiser.pdf
+Synthetic-suite.zip
+PromptOptimiser-Pilot.zip
+PromptOptimiser-small-*.zip
+EVALUATION.md
+RESEARCH_SOURCES.md
+local_review/
+research/
+output/
+pilot/
+tmp/
+docs/superpowers/
+
+# Keep private-audit evaluation notes local; publish only public synthetic eval summaries.
+evaluation/GEMINI_REVIEW.md
+evaluation/LEDGER.md
+evaluation/TRAINING_HANDOFF.md
+evaluation/audit.json
+evaluation/audit.py
+evaluation/brief.py
+evaluation/check_training_handoff.py
+evaluation/measure_selector.py
+evaluation/selector.json
+evaluation/verify.py
+
+# Training lab private/ephemeral/large binary artifacts
+training_lab/.private/
+training_lab/runs/
+training_lab/staging/
+training_lab/data_v3/
+training_lab/PromptOptimiser-Kit.zip
+
+# Model weights, caches, and runtime databases
+*.gguf
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.sqlite*
+*.db*
+*.part
+*.tmp
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.DS_Store
+Thumbs.db
