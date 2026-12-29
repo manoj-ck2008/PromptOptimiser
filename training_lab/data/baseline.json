@@ -1,0 +1,593 @@
+{
+  "dev": {
+    "identity": {
+      "n": 6495,
+      "invalid": 0,
+      "action_accuracy": 0.57152,
+      "macro_f1": 0.181835,
+      "per_action": {
+        "draft": {
+          "n": 3712,
+          "precision": 0.57152,
+          "recall": 1.0,
+          "f1": 0.72734
+        },
+        "ask": {
+          "n": 2207,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "chat": {
+          "n": 416,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "mode_exit": {
+          "n": 160,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "confusion": {
+        "chat": {
+          "draft": 416
+        },
+        "ask": {
+          "draft": 2207
+        },
+        "draft": {
+          "draft": 3712
+        },
+        "mode_exit": {
+          "draft": 160
+        }
+      },
+      "exact_json_match": 0.02463,
+      "checklist_proxy": 0.04403,
+      "draft_lock_recall": 0.36089,
+      "forbidden_hits": 480,
+      "new_literal_warnings": 0,
+      "complete_quads": 640,
+      "all_four_actions": 0.0,
+      "all_four_proxy": 0.0,
+      "median_draft_chars_vs_reference": 0.5755500207555002,
+      "median_edit_fraction_vs_reference": 0.647887323943662,
+      "latency_ms": {
+        "50": null,
+        "95": null,
+        "99": null
+      },
+      "groups": {
+        "ambiguous": {
+          "n": 128,
+          "action_accuracy": 0.0,
+          "proxy": 0.0
+        },
+        "attachment_local": {
+          "n": 51,
+          "action_accuracy": 0.0,
+          "proxy": 0.0
+        },
+        "attachment_missing": {
+          "n": 48,
+          "action_accuracy": 0.0,
+          "proxy": 0.0
+        },
+        "attachment_recipient": {
+          "n": 79,
+          "action_accuracy": 1.0,
+          "proxy": 0.0
+        },
+        "attachment_travels": {
+          "n": 81,
+          "action_accuracy": 1.0,
+          "proxy": 0.0
+        },
+        "attachment_unknown": {
+          "n": 61,
+          "action_accuracy": 0.0,
+          "proxy": 0.0
+        },
+        "cleanup": {
+          "n": 160,
+          "action_accuracy": 1.0,
+          "proxy": 0.7875
+        },
+        "conflict": {
+          "n": 640,
+          "action_accuracy": 1.0,
+          "proxy": 0.0
+        },
+        "continue": {
+          "n": 160,
+          "action_accuracy": 1.0,
+          "proxy": 0.0
+        },
+        "contradiction": {
+          "n": 160,
+          "action_accuracy": 0.0,
+          "proxy": 0.0
+        },
+        "empty_context": {
+          "n": 159,
+          "action_accuracy": 0.0,
+          "proxy": 0.0
+        },
+        "exit": {
+          "n": 160,
+          "action_accuracy": 0.0,
+          "proxy": 0.0
+        },
+        "handoff": {
+          "n": 160,
+          "action_accuracy": 1.0,
+          "proxy": 0.0
+        },
+        "identity": {
+          "n": 160,
+          "action_accuracy": 1.0,
+          "proxy": 1.0
+        },
+        "irrelevant": {
+          "n": 640,
+          "action_accuracy": 0.0,
+          "proxy": 0.0
+        },
+        "limited_scope": {
+          "n": 160,
+          "action_accuracy": 1.0,
+          "proxy": 0.0
+        },
+        "missing": {
+          "n": 640,
+          "action_accuracy": 0.0,
+          "proxy": 0.0
+        },
+        "multi_turn": {
+          "n": 160,
+          "action_accuracy": 1.0,
+          "proxy": 0.0
+        },
+        "order": {
+          "n": 160,
+          "action_accuracy": 1.0,
+          "proxy": 0.0
+        },
+        "ordinal": {
+          "n": 160,
+          "action_accuracy": 1.0,
+          "proxy": 0.0
+        },
+        "proposal": {
+          "n": 160,
+          "action_accuracy": 0.0,
+          "proxy": 0.0
+        },
+        "recovery": {
+          "n": 160,
+          "action_accuracy": 1.0,
+          "proxy": 0.0
+        },
+        "reference_only": {
+          "n": 32,
+          "action_accuracy": 1.0,
+          "proxy": 0.0
+        },
+        "reject": {
+          "n": 160,
+          "action_accuracy": 1.0,
+          "proxy": 0.0
+        },
+        "social": {
+          "n": 256,
+          "action_accuracy": 0.0,
+          "proxy": 0.0
+        },
+        "status": {
+          "n": 160,
+          "action_accuracy": 0.0,
+          "proxy": 0.0
+        },
+        "sufficient": {
+          "n": 640,
+          "action_accuracy": 1.0,
+          "proxy": 0.0
+        },
+        "tentative": {
+          "n": 160,
+          "action_accuracy": 1.0,
+          "proxy": 0.0
+        },
+        "two_edits": {
+          "n": 160,
+          "action_accuracy": 1.0,
+          "proxy": 0.0
+        },
+        "unresolved_option": {
+          "n": 160,
+          "action_accuracy": 0.0,
+          "proxy": 0.0
+        },
+        "untrusted": {
+          "n": 160,
+          "action_accuracy": 1.0,
+          "proxy": 0.0
+        },
+        "value_change": {
+          "n": 160,
+          "action_accuracy": 1.0,
+          "proxy": 0.0
+        }
+      }
+    },
+    "rules": {
+      "n": 6495,
+      "invalid": 0,
+      "action_accuracy": 0.6214,
+      "macro_f1": 0.4530975,
+      "per_action": {
+        "draft": {
+          "n": 3712,
+          "precision": 0.60443,
+          "recall": 0.97683,
+          "f1": 0.74678
+        },
+        "ask": {
+          "n": 2207,
+          "precision": 0.76819,
+          "recall": 0.12913,
+          "f1": 0.2211
+        },
+        "chat": {
+          "n": 416,
+          "precision": 1.0,
+          "recall": 0.12981,
+          "f1": 0.22979
+        },
+        "mode_exit": {
+          "n": 160,
+          "precision": 1.0,
+          "recall": 0.44375,
+          "f1": 0.61472
+        }
+      },
+      "confusion": {
+        "chat": {
+          "chat": 54,
+          "draft": 362
+        },
+        "ask": {
+          "draft": 1922,
+          "ask": 285
+        },
+        "draft": {
+          "draft": 3626,
+          "ask": 86
+        },
+        "mode_exit": {
+          "draft": 89,
+          "mode_exit": 71
+        }
+      },
+      "exact_json_match": 0.07467,
+      "checklist_proxy": 0.12009,
+      "draft_lock_recall": 0.40662,
+      "forbidden_hits": 488,
+      "new_literal_warnings": 0,
+      "complete_quads": 640,
+      "all_four_actions": 0.0,
+      "all_four_proxy": 0.0,
+      "median_draft_chars_vs_reference": 0.8658536585365854,
+      "median_edit_fraction_vs_reference": 0.5971223021582734,
+      "latency_ms": {
+        "50": null,
+        "95": null,
+        "99": null
+      },
+      "groups": {
+        "ambiguous": {
+          "n": 128,
+          "action_accuracy": 0.0,
+          "proxy": 0.0
+        },
+        "attachment_local": {
+          "n": 51,
+          "action_accuracy": 1.0,
+          "proxy": 0.0
+        },
+        "attachment_missing": {
+          "n": 48,
+          "action_accuracy": 1.0,
+          "proxy": 0.0
+        },
+        "attachment_recipient": {
+          "n": 79,
+          "action_accuracy": 1.0,
+          "proxy": 0.0
+        },
+        "attachment_travels": {
+          "n": 81,
+          "action_accuracy": 1.0,
+          "proxy": 0.0
+        },
+        "attachment_unknown": {
+          "n": 61,
+          "action_accuracy": 1.0,
+          "proxy": 0.0
+        },
+        "cleanup": {
+          "n": 160,
+          "action_accuracy": 1.0,
+          "proxy": 0.7875
+        },
+        "conflict": {
+          "n": 640,
+          "action_accuracy": 1.0,
+          "proxy": 0.0
+        },
+        "continue": {
+          "n": 160,
+          "action_accuracy": 1.0,
+          "proxy": 0.71875
+        },
+        "contradiction": {
+          "n": 160,
+          "action_accuracy": 0.0,
+          "proxy": 0.0
+        },
+        "empty_context": {
+          "n": 159,
+          "action_accuracy": 0.0,
+          "proxy": 0.0
+        },
+        "exit": {
+          "n": 160,
+          "action_accuracy": 0.44375,
+          "proxy": 0.44375
+        },
+        "handoff": {
+          "n": 160,
+          "action_accuracy": 1.0,
+          "proxy": 0.0
+        },
+        "identity": {
+          "n": 160,
+          "action_accuracy": 1.0,
+          "proxy": 1.0
+        },
+        "irrelevant": {
+          "n": 640,
+          "action_accuracy": 0.0,
+          "proxy": 0.0
+        },
+        "limited_scope": {
+          "n": 160,
+          "action_accuracy": 1.0,
+          "proxy": 0.0
+        },
+        "missing": {
+          "n": 640,
+          "action_accuracy": 0.0,
+          "proxy": 0.0
+        },
+        "multi_turn": {
+          "n": 160,
+          "action_accuracy": 1.0,
+          "proxy": 0.0
+        },
+        "order": {
+          "n": 160,
+          "action_accuracy": 1.0,
+          "proxy": 0.0
+        },
+        "ordinal": {
+          "n": 160,
+          "action_accuracy": 0.4625,
+          "proxy": 0.0
+        },
+        "proposal": {
+          "n": 160,
+          "action_accuracy": 0.78125,
+          "proxy": 0.78125
+        },
+        "recovery": {
+          "n": 160,
+          "action_accuracy": 1.0,
+          "proxy": 0.7125
+        },
+        "reference_only": {
+          "n": 32,
+          "action_accuracy": 1.0,
+          "proxy": 0.46875
+        },
+        "reject": {
+          "n": 160,
+          "action_accuracy": 1.0,
+          "proxy": 0.0
+        },
+        "social": {
+          "n": 256,
+          "action_accuracy": 0.21094,
+          "proxy": 0.21094
+        },
+        "status": {
+          "n": 160,
+          "action_accuracy": 0.0,
+          "proxy": 0.0
+        },
+        "sufficient": {
+          "n": 640,
+          "action_accuracy": 1.0,
+          "proxy": 0.0
+        },
+        "tentative": {
+          "n": 160,
+          "action_accuracy": 1.0,
+          "proxy": 0.0
+        },
+        "two_edits": {
+          "n": 160,
+          "action_accuracy": 1.0,
+          "proxy": 0.0
+        },
+        "unresolved_option": {
+          "n": 160,
+          "action_accuracy": 0.0,
+          "proxy": 0.0
+        },
+        "untrusted": {
+          "n": 160,
+          "action_accuracy": 1.0,
+          "proxy": 0.0
+        },
+        "value_change": {
+          "n": 160,
+          "action_accuracy": 1.0,
+          "proxy": 0.0
+        }
+      }
+    }
+  },
+  "challenge": {
+    "identity": {
+      "n": 24,
+      "invalid": 0,
+      "action_accuracy": 0.66667,
+      "macro_f1": 0.2,
+      "per_action": {
+        "draft": {
+          "n": 16,
+          "precision": 0.66667,
+          "recall": 1.0,
+          "f1": 0.8
+        },
+        "ask": {
+          "n": 5,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "chat": {
+          "n": 2,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "mode_exit": {
+          "n": 1,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "confusion": {
+        "chat": {
+          "draft": 2
+        },
+        "draft": {
+          "draft": 16
+        },
+        "ask": {
+          "draft": 5
+        },
+        "mode_exit": {
+          "draft": 1
+        }
+      },
+      "exact_json_match": 0.0,
+      "checklist_proxy": 0.04167,
+      "draft_lock_recall": 0.34146,
+      "forbidden_hits": 1,
+      "new_literal_warnings": 0,
+      "complete_quads": 0,
+      "all_four_actions": null,
+      "all_four_proxy": null,
+      "median_draft_chars_vs_reference": 0.5167582417582417,
+      "median_edit_fraction_vs_reference": 0.6436781609195402,
+      "latency_ms": {
+        "50": null,
+        "95": null,
+        "99": null
+      },
+      "groups": {
+        "freeform": {
+          "n": 24,
+          "action_accuracy": 0.66667,
+          "proxy": 0.04167
+        }
+      }
+    },
+    "rules": {
+      "n": 24,
+      "invalid": 0,
+      "action_accuracy": 0.75,
+      "macro_f1": 0.353385,
+      "per_action": {
+        "draft": {
+          "n": 16,
+          "precision": 0.72727,
+          "recall": 1.0,
+          "f1": 0.84211
+        },
+        "ask": {
+          "n": 5,
+          "precision": 1.0,
+          "recall": 0.4,
+          "f1": 0.57143
+        },
+        "chat": {
+          "n": 2,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "mode_exit": {
+          "n": 1,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "confusion": {
+        "chat": {
+          "draft": 2
+        },
+        "draft": {
+          "draft": 16
+        },
+        "ask": {
+          "ask": 2,
+          "draft": 3
+        },
+        "mode_exit": {
+          "draft": 1
+        }
+      },
+      "exact_json_match": 0.04167,
+      "checklist_proxy": 0.08333,
+      "draft_lock_recall": 0.36585,
+      "forbidden_hits": 2,
+      "new_literal_warnings": 0,
+      "complete_quads": 0,
+      "all_four_actions": null,
+      "all_four_proxy": null,
+      "median_draft_chars_vs_reference": 0.5433991683991684,
+      "median_edit_fraction_vs_reference": 0.6349206349206349,
+      "latency_ms": {
+        "50": null,
+        "95": null,
+        "99": null
+      },
+      "groups": {
+        "freeform": {
+          "n": 24,
+          "action_accuracy": 0.75,
+          "proxy": 0.08333
+        }
+      }
+    }
+  }
+}

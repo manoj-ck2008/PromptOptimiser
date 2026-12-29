@@ -1,0 +1,160 @@
+{
+  "manifest_sha256": "973b596db3ef6aa6f23e51be4cffdc6938f8446ecc8d1e44af6885de1cfabd3a",
+  "book_sha256": "26b1af2248f3fe2fb92836442dcc9df9a803b8a9d3391eaa5e55285fdf072617",
+  "python": "3.12.14",
+  "packages": {
+    "transformers": "4.57.3",
+    "huggingface-hub": "0.36.0",
+    "tokenizers": "0.22.2",
+    "Jinja2": "3.1.6",
+    "pyarrow": "21.0.0",
+    "nbformat": "5.10.4"
+  },
+  "test_summary": {
+    "passed": 29,
+    "failed": 0,
+    "skipped": 0
+  },
+  "checks_passed": {
+    "embedded modules": 13,
+    "notebook defaults": 5,
+    "markdown links": 14,
+    "small token splits": 4,
+    "large token splits": 4,
+    "constraints isolation": 250,
+    "recap isolation": 250,
+    "ifeval isolation": 250,
+    "bpo isolation": 250
+  },
+  "check_mode": "clean temporary directory replay, four reports byte-identical",
+  "tokenizer_preflight": {
+    "small": {
+      "model": "Qwen/Qwen3-1.7B",
+      "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+      "manifest": "973b596db3ef6aa6f23e51be4cffdc6938f8446ecc8d1e44af6885de1cfabd3a",
+      "lengths": {
+        "train": {
+          "rows": 25966,
+          "tokens": 7873409,
+          "loss_tokens": 592916,
+          "max_tokens": 413,
+          "p95": 394,
+          "max_new_tokens_needed": 47
+        },
+        "dev": {
+          "rows": 6495,
+          "tokens": 1976116,
+          "loss_tokens": 148989,
+          "max_tokens": 410,
+          "p95": 398,
+          "max_new_tokens_needed": 47
+        },
+        "test": {
+          "rows": 6492,
+          "tokens": 1979618,
+          "loss_tokens": 149952,
+          "max_tokens": 411,
+          "p95": 397,
+          "max_new_tokens_needed": 47
+        },
+        "challenge": {
+          "rows": 24,
+          "tokens": 6362,
+          "loss_tokens": 593,
+          "max_tokens": 786,
+          "p95": 273,
+          "max_new_tokens_needed": 91
+        }
+      }
+    },
+    "large": {
+      "model": "Qwen/Qwen3-4B-Instruct-2507",
+      "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+      "manifest": "973b596db3ef6aa6f23e51be4cffdc6938f8446ecc8d1e44af6885de1cfabd3a",
+      "lengths": {
+        "train": {
+          "rows": 25966,
+          "tokens": 7769545,
+          "loss_tokens": 592916,
+          "max_tokens": 409,
+          "p95": 390,
+          "max_new_tokens_needed": 47
+        },
+        "dev": {
+          "rows": 6495,
+          "tokens": 1950136,
+          "loss_tokens": 148989,
+          "max_tokens": 406,
+          "p95": 394,
+          "max_new_tokens_needed": 47
+        },
+        "test": {
+          "rows": 6492,
+          "tokens": 1953650,
+          "loss_tokens": 149952,
+          "max_tokens": 407,
+          "p95": 393,
+          "max_new_tokens_needed": 47
+        },
+        "challenge": {
+          "rows": 24,
+          "tokens": 6266,
+          "loss_tokens": 593,
+          "max_tokens": 782,
+          "p95": 269,
+          "max_new_tokens_needed": 91
+        }
+      }
+    }
+  },
+  "external_manifests": {
+    "constraints": {
+      "source": "HuggingFaceTB/smoltalk",
+      "revision": "d4fb9016060e319f126a0546acb8e9238ac1c2f2",
+      "file": "data/smol-constraints/train-00000-of-00001.parquet",
+      "purpose": "review_seeds",
+      "sha256": "3369eaff911d3511ee21561a3b8607e1acfd773a6ade80f4759490ffdcce7ba4",
+      "staged": 250,
+      "filtered": 2
+    },
+    "recap": {
+      "source": "megagonlabs/recap",
+      "revision": "0a4bbdeb13e68b0bd2d38bbebdef8165e7ba3954",
+      "file": "recap.json",
+      "purpose": "eval_only",
+      "sha256": "65466c238b401d7e78a7bab3ce7f8c74607c509fad63ab46a266f4cd6482cbd4",
+      "staged": 250,
+      "filtered": 0
+    },
+    "ifeval": {
+      "source": "google/IFEval",
+      "revision": "966cd89545d6b6acfd7638bc708b98261ca58e84",
+      "file": "ifeval_input_data.jsonl",
+      "purpose": "eval_only",
+      "sha256": "6a85310ca8ce15eff755aa08a3a4ff931c7e273e7515ebb3c492ea85fd8288f2",
+      "staged": 250,
+      "filtered": 1
+    },
+    "bpo": {
+      "source": "zai-org/BPO",
+      "revision": "cafa8b3e628f50981df485acee4801fe601264d8",
+      "file": "train.json",
+      "purpose": "compare_only",
+      "sha256": "c6a423aaf3167f97fc216c278123f640b04e7256fb540541b82e00c586b75b34",
+      "staged": 250,
+      "filtered": 2
+    }
+  },
+  "excluded": [
+    "Private data",
+    "Review decisions",
+    "External rows",
+    "Model weights"
+  ],
+  "untested": [
+    "Colab/Kaggle hosted runtime",
+    "CUDA model inference",
+    "Adapter training and resume",
+    "Human acceptance"
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "manifest_sha256": "973b596db3ef6aa6f23e51be4cffdc6938f8446ecc8d1e44af6885de1cfabd3a",
+  "coverage": {
+    "train": {
+      "rows": 25966,
+      "clusters": 640,
+      "quads": 2560,
+      "message_words": [
+        1,
+        80
+      ]
+    },
+    "dev": {
+      "rows": 6495,
+      "clusters": 160,
+      "quads": 640,
+      "message_words": [
+        1,
+        80
+      ]
+    },
+    "test": {
+      "rows": 6492,
+      "clusters": 160,
+      "quads": 640,
+      "message_words": [
+        1,
+        79
+      ]
+    },
+    "challenge": {
+      "rows": 24,
+      "clusters": 24,
+      "quads": 0,
+      "message_words": [
+        1,
+        437
+      ]
+    }
+  },
+  "quad_action_accuracy": {
+    "dev": {
+      "majority": 0.5,
+      "nonempty": 0.5,
+      "surface_tree": 0.5,
+      "message_nb": 0.5,
+      "history_nb": 0.5,
+      "matched_nb": 0.5,
+      "both_nb": 0.5
+    },
+    "test": {
+      "majority": 0.5,
+      "nonempty": 0.5,
+      "surface_tree": 0.5,
+      "message_nb": 0.5,
+      "history_nb": 0.5,
+      "matched_nb": 0.5,
+      "both_nb": 0.5
+    }
+  },
+  "max_shortcut": 0.5,
+  "cap": 0.6,
+  "passed": true,
+  "scope": "Synthetic binary matched groups only. Empty-history stress and free-form controls are scored separately."
+}

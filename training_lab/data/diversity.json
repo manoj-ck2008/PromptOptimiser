@@ -1,0 +1,21 @@
+{
+  "train_distinct_messages": 8313,
+  "train_distinct_targets": 9111,
+  "train_distinct_draft_texts": 8304,
+  "shared_messages_train_dev": 163,
+  "shared_draft_texts_train_dev": 0,
+  "dev_four_class_message_only_nb": {
+    "all": {
+      "n": 6495,
+      "accuracy": 0.7057736720554273
+    },
+    "controls": {
+      "n": 3935,
+      "accuracy": 0.8396442185514612
+    },
+    "quads": {
+      "n": 2560,
+      "accuracy": 0.5
+    }
+  }
+}
