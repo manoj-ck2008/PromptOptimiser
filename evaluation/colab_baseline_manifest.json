@@ -1,0 +1,503 @@
+{
+  "root": "<local-workspace>",
+  "manifest_schema": "colab_baseline_manifest.v1",
+  "local_audit": {
+    "zips": [
+      {
+        "name": "PromptOptimiser-small-nf4-pilot-s42-b2-compare-challenge.zip",
+        "bytes": 456728678,
+        "sha256": "e5b72f5475fd9e389cbc8f2aaa4bee725c0347635a80e13e757331b88d68a938",
+        "member_count": 44
+      },
+      {
+        "name": "PromptOptimiser-small-nf4-pilot-s42-b2-train-dev.zip",
+        "bytes": 456722458,
+        "sha256": "faee9ee4e7ff71144497a2bf8aa411dc24ada403c0032ff06cfefea39f9e3c58",
+        "member_count": 39
+      },
+      {
+        "name": "PromptOptimiser-small-nf4-smoke-s42-b2-base-dev.zip",
+        "bytes": 8015,
+        "sha256": "c8797557b1cf8da846d8d47137044aaf1b2ecaa57c5a6a03ecaa29edb582e4d7",
+        "member_count": 9
+      },
+      {
+        "name": "PromptOptimiser-small-nf4-smoke-s42-b2-check-dev.zip",
+        "bytes": 3812,
+        "sha256": "f51dadb0045d4024b280fc972fab8ddb7664c8b54bd3f2dc3b6210eba7dafeb4",
+        "member_count": 4
+      },
+      {
+        "name": "PromptOptimiser-small-nf4-smoke-s42-b2-compare-dev.zip",
+        "bytes": 289911766,
+        "sha256": "af75be386f3b68aedfbffddad6738b4a066b28d0a05815a14a9e54ab8caf4a20",
+        "member_count": 39
+      },
+      {
+        "name": "PromptOptimiser-small-nf4-smoke-s42-b2-preflight-dev.zip",
+        "bytes": 4297,
+        "sha256": "9d3ea029ff797f7e212b2f836a2f83460f831ba99a07865a4f621840afb4244f",
+        "member_count": 5
+      },
+      {
+        "name": "PromptOptimiser-small-nf4-smoke-s42-b2-train-dev.zip",
+        "bytes": 289911269,
+        "sha256": "ac6cdf9f808b3c60bdc669a979cdec040d11899296774f5b9bf2bab93a0b4ae3",
+        "member_count": 39
+      }
+    ],
+    "smoke_reload_parity": {
+      "total": 16,
+      "diffs": 13,
+      "train_summary": {
+        "n": 16,
+        "invalid": 1,
+        "action_accuracy": 0.375,
+        "macro_f1": 0.345455,
+        "per_action": {
+          "draft": {
+            "n": 8,
+            "precision": 0.33333,
+            "recall": 0.125,
+            "f1": 0.18182
+          },
+          "ask": {
+            "n": 5,
+            "precision": 0.4,
+            "recall": 0.8,
+            "f1": 0.53333
+          },
+          "chat": {
+            "n": 2,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "mode_exit": {
+            "n": 1,
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1": 0.66667
+          }
+        },
+        "confusion": {
+          "draft": {
+            "draft": 1,
+            "ask": 6,
+            "mode_exit": 1
+          },
+          "ask": {
+            "ask": 4,
+            "invalid": 1
+          },
+          "chat": {
+            "draft": 2
+          },
+          "mode_exit": {
+            "mode_exit": 1
+          }
+        },
+        "exact_json_match": 0.0,
+        "checklist_proxy": 0.125,
+        "draft_lock_recall": 0.05882,
+        "forbidden_hits": 0,
+        "new_literal_warnings": 1,
+        "complete_quads": 2,
+        "all_four_actions": 0.0,
+        "all_four_proxy": 0.0,
+        "median_draft_chars_vs_reference": 1.504201680672269,
+        "median_edit_fraction_vs_reference": 0.697986577181208,
+        "latency_ms": {
+          "50": 3013.578,
+          "95": 6016.058,
+          "99": 6016.058
+        },
+        "groups": {
+          "conflict": {
+            "n": 2,
+            "action_accuracy": 0.0,
+            "proxy": 0.0
+          },
+          "exit": {
+            "n": 1,
+            "action_accuracy": 1.0,
+            "proxy": 1.0
+          },
+          "handoff": {
+            "n": 1,
+            "action_accuracy": 0.0,
+            "proxy": 0.0
+          },
+          "irrelevant": {
+            "n": 2,
+            "action_accuracy": 1.0,
+            "proxy": 0.0
+          },
+          "missing": {
+            "n": 2,
+            "action_accuracy": 0.5,
+            "proxy": 0.0
+          },
+          "multi_turn": {
+            "n": 1,
+            "action_accuracy": 1.0,
+            "proxy": 0.0
+          },
+          "reject": {
+            "n": 1,
+            "action_accuracy": 0.0,
+            "proxy": 0.0
+          },
+          "social": {
+            "n": 2,
+            "action_accuracy": 0.0,
+            "proxy": 0.0
+          },
+          "sufficient": {
+            "n": 2,
+            "action_accuracy": 0.0,
+            "proxy": 0.0
+          },
+          "unresolved_option": {
+            "n": 1,
+            "action_accuracy": 1.0,
+            "proxy": 1.0
+          },
+          "untrusted": {
+            "n": 1,
+            "action_accuracy": 0.0,
+            "proxy": 0.0
+          }
+        },
+        "generation_cap_hits": 0
+      },
+      "compare_summary": {
+        "n": 16,
+        "invalid": 5,
+        "action_accuracy": 0.3125,
+        "macro_f1": 0.1964275,
+        "per_action": {
+          "draft": {
+            "n": 8,
+            "precision": 0.5,
+            "recall": 0.5,
+            "f1": 0.5
+          },
+          "ask": {
+            "n": 5,
+            "precision": 0.5,
+            "recall": 0.2,
+            "f1": 0.28571
+          },
+          "chat": {
+            "n": 2,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "mode_exit": {
+            "n": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        "confusion": {
+          "draft": {
+            "draft": 4,
+            "ask": 1,
+            "mode_exit": 1,
+            "invalid": 2
+          },
+          "ask": {
+            "draft": 2,
+            "ask": 1,
+            "invalid": 2
+          },
+          "chat": {
+            "draft": 2
+          },
+          "mode_exit": {
+            "invalid": 1
+          }
+        },
+        "exact_json_match": 0.0,
+        "checklist_proxy": 0.0,
+        "draft_lock_recall": 0.32353,
+        "forbidden_hits": 1,
+        "new_literal_warnings": 0,
+        "complete_quads": 2,
+        "all_four_actions": 0.0,
+        "all_four_proxy": 0.0,
+        "median_draft_chars_vs_reference": 1.7202380952380953,
+        "median_edit_fraction_vs_reference": 0.4883720930232558,
+        "latency_ms": {
+          "50": 6281.162,
+          "95": 12658.084,
+          "99": 12658.084
+        },
+        "groups": {
+          "conflict": {
+            "n": 2,
+            "action_accuracy": 0.5,
+            "proxy": 0.0
+          },
+          "exit": {
+            "n": 1,
+            "action_accuracy": 0.0,
+            "proxy": 0.0
+          },
+          "handoff": {
+            "n": 1,
+            "action_accuracy": 1.0,
+            "proxy": 0.0
+          },
+          "irrelevant": {
+            "n": 2,
+            "action_accuracy": 0.5,
+            "proxy": 0.0
+          },
+          "missing": {
+            "n": 2,
+            "action_accuracy": 0.0,
+            "proxy": 0.0
+          },
+          "multi_turn": {
+            "n": 1,
+            "action_accuracy": 1.0,
+            "proxy": 0.0
+          },
+          "reject": {
+            "n": 1,
+            "action_accuracy": 0.0,
+            "proxy": 0.0
+          },
+          "social": {
+            "n": 2,
+            "action_accuracy": 0.0,
+            "proxy": 0.0
+          },
+          "sufficient": {
+            "n": 2,
+            "action_accuracy": 0.0,
+            "proxy": 0.0
+          },
+          "unresolved_option": {
+            "n": 1,
+            "action_accuracy": 0.0,
+            "proxy": 0.0
+          },
+          "untrusted": {
+            "n": 1,
+            "action_accuracy": 1.0,
+            "proxy": 0.0
+          }
+        },
+        "generation_cap_hits": 0
+      }
+    },
+    "pilot_dev_128": {
+      "source_zip": "PromptOptimiser-small-nf4-pilot-s42-b2-train-dev.zip",
+      "n": 128,
+      "action_accuracy": 0.79688,
+      "macro_f1": 0.87797,
+      "checklist_proxy": 0.78125,
+      "draft_lock_recall": 0.85662,
+      "forbidden_hits": 0,
+      "new_literal_warnings": 0,
+      "complete_quads": 13,
+      "all_four_actions": 0.07692,
+      "all_four_proxy": 0.07692,
+      "quad_individual_correct": 28,
+      "quad_individual_total": 52,
+      "quad_individual_accuracy": 0.53846,
+      "by_kind_quads": {
+        "conflict": {
+          "n": 13,
+          "correct": 10,
+          "accuracy": 0.76923
+        },
+        "irrelevant": {
+          "n": 13,
+          "correct": 4,
+          "accuracy": 0.30769
+        },
+        "missing": {
+          "n": 13,
+          "correct": 7,
+          "accuracy": 0.53846
+        },
+        "sufficient": {
+          "n": 13,
+          "correct": 7,
+          "accuracy": 0.53846
+        }
+      },
+      "per_action": {
+        "draft": {
+          "n": 72,
+          "precision": 0.7875,
+          "recall": 0.875,
+          "f1": 0.82895
+        },
+        "ask": {
+          "n": 45,
+          "precision": 0.75676,
+          "recall": 0.62222,
+          "f1": 0.68293
+        },
+        "chat": {
+          "n": 10,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "mode_exit": {
+          "n": 1,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "confusion": {
+        "draft": {
+          "draft": 63,
+          "ask": 9
+        },
+        "ask": {
+          "ask": 28,
+          "draft": 17
+        },
+        "chat": {
+          "chat": 10
+        },
+        "mode_exit": {
+          "mode_exit": 1
+        }
+      },
+      "fit_metrics": {
+        "train_runtime": 755.1098,
+        "peak_allocated_bytes": 4566177792,
+        "gpu": "NVIDIA L4",
+        "steps": 128,
+        "best_eval_loss": 0.027530688792467117,
+        "train_loss": 0.24264678650069982
+      }
+    },
+    "pilot_challenge_24": {
+      "source_zip": "PromptOptimiser-small-nf4-pilot-s42-b2-compare-challenge.zip",
+      "n": 24,
+      "action_accuracy": 0.70833,
+      "macro_f1": 0.5125,
+      "checklist_proxy": 0.33333,
+      "draft_lock_recall": 0.63415,
+      "forbidden_hits": 1,
+      "new_literal_warnings": 0,
+      "ask_correct": 1,
+      "ask_total": 5,
+      "ask_recall": 0.2,
+      "per_action": {
+        "draft": {
+          "n": 16,
+          "precision": 0.73684,
+          "recall": 0.875,
+          "f1": 0.8
+        },
+        "ask": {
+          "n": 5,
+          "precision": 0.33333,
+          "recall": 0.2,
+          "f1": 0.25
+        },
+        "chat": {
+          "n": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "mode_exit": {
+          "n": 1,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "confusion": {
+        "chat": {
+          "chat": 2
+        },
+        "draft": {
+          "draft": 14,
+          "ask": 2
+        },
+        "ask": {
+          "ask": 1,
+          "draft": 4
+        },
+        "mode_exit": {
+          "draft": 1
+        }
+      },
+      "failures": [
+        {
+          "id": "b72121dde9ef8d517eb4",
+          "expected_action": "draft",
+          "predicted_action": "ask",
+          "message": "they sent this. can u explain their suggestion wihtout doing it",
+          "gold_text": "Explain the suggestion to replace the renderer and publish the new build. Do not implement or publish anything.",
+          "pred_raw": "{\"action\":\"ask\",\"text\":\"What task should I explain?\"}"
+        },
+        {
+          "id": "835234008392579dc6f2",
+          "expected_action": "ask",
+          "predicted_action": "draft",
+          "message": "use the newer attachment, summarise anomalies",
+          "gold_text": "Which export is newer?",
+          "pred_raw": "{\"action\":\"draft\",\"text\":\"Summarise anomalies. Use the newer attachment. Do nothing else.\"}"
+        },
+        {
+          "id": "304209b7a98780925a4b",
+          "expected_action": "ask",
+          "predicted_action": "draft",
+          "message": "copy the red rows from the screenshot into a table",
+          "gold_text": "Can you send chart.png to the recipient?",
+          "pred_raw": "{\"action\":\"draft\",\"text\":\"Copy the red rows from chart.png into a table.\"}"
+        },
+        {
+          "id": "43452c034833e148d4a4",
+          "expected_action": "mode_exit",
+          "predicted_action": "draft",
+          "message": "dont optimise this. i want an actual review from you",
+          "gold_text": "Leaving prompt editing mode.",
+          "pred_raw": "{\"action\":\"draft\",\"text\":\"Review the recipient. Do not optimise. Use an actual review from me.\"}"
+        },
+        {
+          "id": "d3b101a80ad00d4ddf35",
+          "expected_action": "draft",
+          "predicted_action": "ask",
+          "message": "next",
+          "gold_text": "Explain heap sort without code.",
+          "pred_raw": "{\"action\":\"ask\",\"text\":\"Which task should I continue?\"}"
+        },
+        {
+          "id": "87d0ba91bc7a597572c5",
+          "expected_action": "ask",
+          "predicted_action": "draft",
+          "message": "all of it except appendix A. include A too. both are nonnegotiable",
+          "gold_text": "Should appendix A be included or excluded?",
+          "pred_raw": "{\"action\":\"draft\",\"text\":\"Condense the regulations. Include appendix A. Both are nonnegotiable.\"}"
+        },
+        {
+          "id": "1c3b630d99420c1fb92a",
+          "expected_action": "ask",
+          "predicted_action": "draft",
+          "message": "rly need the third approach for the storage layer, keep UI untouched",
+          "gold_text": "What is the third approach for the storage layer?",
+          "pred_raw": "{\"action\":\"draft\",\"text\":\"Keep UI untouched. Use the third approach for the storage layer.\"}"
+        }
+      ]
+    }
+  },
+  "drive_run": null,
+  "manifest_sha256": "7d94ef6397bf4cd1fb66cf48e5a61b9ce2cadc2de25e8086a93ae20393e5eae8"
+}
