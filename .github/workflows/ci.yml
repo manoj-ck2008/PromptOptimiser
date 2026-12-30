@@ -1,0 +1,37 @@
+name: CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    name: Offline Verification (Python ${{ matrix.python-version }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: [ '3.11', '3.12' ]
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Audit public tree privacy and hygiene
+        run: python3 scripts/verify_public_tree.py
+
+      - name: Run offline unit tests
+        run: python3 -m unittest discover -s training_lab -p "test_*.py" -v
+
+      - name: Run adversarial verifier corruption gate
+        run: python3 training_lab/verifier.py --corruption-gate

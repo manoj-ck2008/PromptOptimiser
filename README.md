@@ -1,5 +1,8 @@
 # PromptOptimiser
 
+[![CI](https://github.com/manoj-ck2008/PromptOptimiser/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/manoj-ck2008/PromptOptimiser/actions/workflows/ci.yml)
+[![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
+
 > **I write terrible prompts at 2 a.m., then get annoyed when the LLM doesn't read my mind.**  
 > So instead of learning to type like a normal human, I trained a local 1.7B specialist model whose sole job in life is to clean up my chaotic messages, resolve what I actually meant from context, protect my constraints, and hand me a self-contained prompt before the real model ever sees it.
 
